@@ -1,0 +1,154 @@
+
+# ==========================================
+# MindMirror - Git Ignore
+# ==========================================
+
+# Python virtual environments
+.venv/
+venv/
+env/
+
+# Python cache files
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Firebase private credentials
+serviceAccountKey.json
+firebase-adminsdk-*.json
+*service-account*.json
+*service_account*.json
+
+# Logs
+*.log
+logs/
+
+# Database files and local data
+*.sqlite
+*.sqlite3
+*.db
+
+# Node dependencies
+node_modules/
+
+# Editor and operating system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Python testing and coverage
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Flask temporary files
+instance/
+
+# Unity generated files
+Library/
+Temp/
+Obj/
+Logs/
+UserSettings/
+MemoryCaptures/
+Recordings/
+
+# Unity generated build folders
+[Bb]uild/
+[Bb]uilds/
+
+# Unity IDE generated files
+.vs/
+.gradle/
+ExportedObj/
+
+# Android generated files
+*.apk
+*.aab
+
+# Temporary files
+*.tmp
+*.bak
+*.swp
+
+# Python virtual environments
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Environment secrets
+.env
+.env.*
+!.env.example
+
+# Firebase private credentials
+serviceAccountKey.json
+firebase-adminsdk-*.json
+*service-account*.json
+*service_account*.json
+
+# Firebase test credentials and temporary files
+backend/firebase_token_user_b.txt
+backend/firebase_login_user_b.py
+backend/authorization_test_marker.txt
+backend/authorization_test_record_id.txt
+
+# Temporary test data
+backend/social_support.txt
+
+# Editor files
+.vscode/
+.idea/
+
+# Node dependencies
+node_modules/
+
+# Unity generated files
+Library/
+Temp/
+Obj/
+Logs/
+UserSettings/
+
+# Unity builds
+Build/
+Builds/
+
+# Android build files
+*.apk
+*.aab
+
+# Firebase private credentials
+firebase-key.json
+firebase-key-backup.json
+serviceAccountKey.json
+firebase-adminsdk-*.json
+
+# Firebase authentication tokens
+firebase_token.txt
+firebase_token_user_b.txt
+
+# VAPID private key
+vapid_private.pem
+
+# Test credentials and temporary data
+authorization_test_marker.txt
+authorization_test_record_id.txt
+firebase_login_user_b.py
+social_support.txt
+
+# Python virtual environment and cache
+.venv/
+__pycache__/
+.pytest_cache/
